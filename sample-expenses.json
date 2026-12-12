@@ -1,0 +1,44 @@
+[
+  {
+    "id": "exp_1001",
+    "item": "Campus Canteen Lunch",
+    "amount": 110,
+    "category": "Food",
+    "date": "2026-12-12"
+  },
+  {
+    "id": "exp_1002",
+    "item": "Bus Pass Recharge",
+    "amount": 180,
+    "category": "Travel",
+    "date": "2026-12-11"
+  },
+  {
+    "id": "exp_1003",
+    "item": "Lab Record Printouts",
+    "amount": 65,
+    "category": "Printouts",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "exp_1004",
+    "item": "Evening Coffee & Samosa",
+    "amount": 45,
+    "category": "Snacks",
+    "date": "2026-12-10"
+  },
+  {
+    "id": "exp_1005",
+    "item": "Notebooks and Gel Pens",
+    "amount": 240,
+    "category": "Shopping",
+    "date": "2026-12-08"
+  },
+  {
+    "id": "exp_1006",
+    "item": "Coding Club Registration",
+    "amount": 150,
+    "category": "Other",
+    "date": "2026-12-06"
+  }
+]
